@@ -12,8 +12,11 @@ time = "0.1.12"
 regex = "0.1.41
 use regex::Regex;
 
+
 $ cargo update         # updates all dependencies
 $ cargo update regex   # updates just “regex”
 
 $ cargo test foo
 
+:q
+:q!
