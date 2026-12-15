@@ -312,6 +312,42 @@ intersection.
 $L(D)= \{ f: K(C)^*: div(f) \ge -D \}$.  $l(D)= dim (L(D))$.
 \\
 \\
+{\bf A simple definition of $I(P, F, G)$:}  Suppose $F$ and $G$ are forms over $X,Y,Z$ and
+$(0,0,1) \notin V(F) \cup V(G)$ or any line joining any such two points.  Define
+$R(X,Y) = Res_{Z=0}(F,G)$.  Define $I(P,F,G)$ for $P \in V(F \cap G)$ as the
+multiplicity of $X:Y$ as a solution of $R(X:Y) = 0$. If $m=deg(F)$ and $n=deg(G)$,
+$R(\lambda x, \lambda y) = \lambda^{mn} R(x,y)$.
+\\
+\\
+{\bf Some facts:} If a line $L$ is defined by $l(t) = (1-t) {\vec a} + t {\vec b}$,
+$0 \leq t \leq 1$, and define $\phi(t)= F(l(t))$.  If $P= \phi(t_0)$ is a zero
+of $F$, the multiplicity of $t_0$ in $\phi(t_0)$ is the intersection number.  This
+agrees with the above definition.  Both definitions are independant of parameterization.
+If $\phi(s,t)= F((1-t)A + tB)$, over a complete field, $\phi(s,t)= \prod (a_is-b_it)^{n_i}$,
+where $\phi(a_i, b_i)$ is a solution.
+\\
+\\
+{\bf Tangent:} If $P=(a,b,c)$, the tangent to $F$ at $P$ is $F_x(P)(x-a) + F_y(P) (y-b) + F_z(P) (z-c) = 0$.
+\\
+\\
+{\bf Flex:}  Suppose $P \in V(F)$, $F(x_1, x_2, x_3)= F(P) + \sum F_i(P) x_i + \sum F_{ij}(P)x_i x_j + ...$.
+Define $H_f(P) = det(F_{ij}(P))$. $P$ is a \emph{flex} at $P$ if $H_f(P) =0$.
+\\
+\\
+{\bf Example:} Suppose $f(x,y)= y - x^2 + 1$ and $g(x,y)= y - x^2 -1$, so
+$F(x,y,z)= yz-x^2+z^2$ and $G(x,y,z) = xz - x^2 -z^2$.  $(0,0,1)$ is not
+in the intersection of $F$ and $G$ or any line joining two such points.
+$(0,1,0)$ is an intersection point and
+$R(X,Y)= det\left(
+\begin{array}{cccc}
+1 & y & -x^2 & 0 \\
+0 & 1 & y & -x^2 \\
+-1 & y & -x^2 & 0 \\
+0 & -1 & y & -x^2 \\
+\end{array}
+\right) = -4x^4$.  So $(0,1,0)$ has multiplicity $4$ at the intersection.
+\\
+\\
 {\bf Reimann Roch Theorem:} Let
 $X$ be a non-singular projective plane curve.  $\exists g \ge 0: \forall D,
 dim_k(L(D)) \ge deg(D)+1-g$.  The minimum such $g$ is called the genus.
