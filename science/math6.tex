@@ -312,19 +312,24 @@ intersection.
 $L(D)= \{ f: K(C)^*: div(f) \ge -D \}$.  $l(D)= dim (L(D))$.
 \\
 \\
-{\bf A simple definition of $I(P, F, G)$:}  Suppose $F$ and $G$ are forms over $X,Y,Z$ and
-$(0,0,1) \notin V(F) \cup V(G)$ or any line joining any such two points.  Define
-$R(X,Y) = Res_{Z=0}(F,G)$.  Define $I(P,F,G)$ for $P \in V(F \cap G)$ as the
-multiplicity of $X:Y$ as a solution of $R(X:Y) = 0$. If $m=deg(F)$ and $n=deg(G)$,
-$R(\lambda x, \lambda y) = \lambda^{mn} R(x,y)$.
-\\
-\\
 {\bf Some facts:} If a line $L$ is defined by $l(t) = (1-t) {\vec a} + t {\vec b}$,
 $0 \leq t \leq 1$, and define $\phi(t)= F(l(t))$.  If $P= \phi(t_0)$ is a zero
 of $F$, the multiplicity of $t_0$ in $\phi(t_0)$ is the intersection number.  This
 agrees with the above definition.  Both definitions are independant of parameterization.
 If $\phi(s,t)= F((1-t)A + tB)$, over a complete field, $\phi(s,t)= \prod (a_is-b_it)^{n_i}$,
-where $\phi(a_i, b_i)$ is a solution.
+where $\phi(a_i, b_i)$ is a solution. $Res_{F,G,z}(x,y)$ is homogeneous of degree $mn$.
+\\
+\\
+{\bf A simple definition of $I(P, F, G)$:}  Suppose $F$ and $G$ are forms over $X,Y,Z$ and
+$(0,0,1) \notin V(F) \cup V(G)$ or any line joining any such two points.  Define
+$R(X,Y) = Res_{Z=0}(F,G)$.  Define $I(P,F,G)$ for $P \in V(F \cap G)$ as the
+multiplicity of $X:Y$ as a solution of $R_{F,G}(X:Y) = 0$. If $m=deg(F)$ and $n=deg(G)$,
+$R_{F,G}(\lambda x, \lambda y) = \lambda^{mn} R(x,y)$.
+Switching to $F(1,0,0) \ne 0 \ne G(1,0,0)$, if the underlying field is complete, and
+$P_i=(a_i,b_i,c_i) \in V(f) \cap V(G)$,
+$R_{F,G, x}(y,z) = \prod (b_i z - c_i y)^{e_i}$, so $I(P_i,F,G) = e_i$ under this definition.
+Thus Bezout simply says $\sum_i e_i = mn$.  $F, G$ have a common component, iff $R_{F,G}(Y,Z)$
+is identically $0$.  $R_{P, QR} = R_{P,Q}R_{P,R}$.
 \\
 \\
 {\bf Tangent:} If $P=(a,b,c)$, the tangent to $F$ at $P$ is $F_x(P)(x-a) + F_y(P) (y-b) + F_z(P) (z-c) = 0$.
@@ -334,6 +339,31 @@ where $\phi(a_i, b_i)$ is a solution.
 Define $H_f(P) = det(F_{ij}(P))$. $P$ is a \emph{flex} at $P$ if $H_f(P) =0$.
 \\
 \\
+{\bf Theorem}  With the immediately previous definitions, we get:  If $C,D$ are curves in
+${\mathbb P}^2$ with no common component, $\exists I(P, C, D)$ such that:\\
+(i)  $I(P,C) = I(P,D,C)$,
+\\
+(ii) $I(P,C,D) = \infty$ is $C$ and $D$ have a common component,
+\\
+(iii) $I(P, C, D) = 0$, if $P \notin C \cap D$,
+\\
+(iv)  If $C$ and $D$ are lines, they intersect at a single point with multiplicity $1$,
+\\
+(v) If $C$ is defined by $F(x,y,z) = 0$,
+$C_1$ is defined by $F_1(x,y,z) = 0$,
+and $C_2$ is defined by $F_2(x,y,z) = 0$,
+$C(x,y,z) = C_1(x,y,z) C_2(x,y,z)$, $I(P, C, D)= I(C_1, C, D) + I(C_2, C, D)$,
+\\
+(vi) If $C$ and $D$ are defined by $F(x,y,z) = 0$ and $G(x,y,z)=0$ of degree $m$ and
+$n$ respectively and $E=FH+G$, where $H$ is homogeneous of degree $m-n$, then $I(P, C,D)= I(P,C,E$.
+\\
+Finally, if $C$ and $D$ have no common component, we can choose projective coordinates such that: (a)
+$(1,0,0) \notin C \cap C$, (b) $(1,0,0)$ does not lie on any line joining twp distinct points in $C \cap D$,
+and (c) $(1,0,0)$ does not lie on the tangent of any element of $C, D$ or any point of $C$ or $D$.
+For $P= (a,b,c) \in C \cap D$, $I(P,C,D)$ is the largest $k$, such that: $bz-cy)^k \mid R_{C,D}(Y,Z)$. \\
+There is an alternative proof below.
+\begin{quote}
+\end{quote}
 {\bf Example:} Suppose $f(x,y)= y - x^2 + 1$ and $g(x,y)= y - x^2 -1$, so
 $F(x,y,z)= yz-x^2+z^2$ and $G(x,y,z) = xz - x^2 -z^2$.  $(0,0,1)$ is not
 in the intersection of $F$ and $G$ or any line joining two such points.
