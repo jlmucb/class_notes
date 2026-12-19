@@ -335,6 +335,12 @@ is identically $0$.  $R_{P, QR} = R_{P,Q}R_{P,R}$.
 {\bf Tangent:} If $P=(a,b,c)$, the tangent to $F$ at $P$ is $F_x(P)(x-a) + F_y(P) (y-b) + F_z(P) (z-c) = 0$.
 \\
 \\
+{\bf Three facts about Resultants:} If $f, g \in k[x]$, $R(f,g) = \prod_{i,j} (\mu_i - \lambda_j)$ where
+$\mu_i$ are the roots of $f$ and $\lambda_j$ are the roots of $g$. If $R$ is homogeneous of degree $d$,
+$ x {\frac {\partial R} {\partial x}}+ y {\frac {\partial R} {\partial y}}+
+z {\frac {\partial R} {\partial z}} = d R(x,y,z) $. $R(f, gh)= R(f,g) R(f,h)$.
+\\
+\\
 {\bf Flex:}  Suppose $P \in V(F)$, $F(x_1, x_2, x_3)= F(P) + \sum F_i(P) x_i + \sum F_{ij}(P)x_i x_j + ...$.
 Define $H_f(P) = det(F_{ij}(P))$. $P$ is a \emph{flex} at $P$ if $H_f(P) =0$.
 \\
@@ -355,7 +361,7 @@ and $C_2$ is defined by $F_2(x,y,z) = 0$,
 $C(x,y,z) = C_1(x,y,z) C_2(x,y,z)$, $I(P, C, D)= I(C_1, C, D) + I(C_2, C, D)$,
 \\
 (vi) If $C$ and $D$ are defined by $F(x,y,z) = 0$ and $G(x,y,z)=0$ of degree $m$ and
-$n$ respectively and $E=FH+G$, where $H$ is homogeneous of degree $m-n$, then $I(P, C,D)= I(P,C,E$.
+$n$ respectively and $E=FH+G$, where $H$ is homogeneous of degree $m-n$, then $I(P, C,D)= I(P,C,E$).
 \\
 Finally, if $C$ and $D$ have no common component, we can choose projective coordinates such that: (a)
 $(1,0,0) \notin C \cap C$, (b) $(1,0,0)$ does not lie on any line joining twp distinct points in $C \cap D$,
