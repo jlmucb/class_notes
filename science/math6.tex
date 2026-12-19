@@ -346,29 +346,49 @@ Define $H_f(P) = det(F_{ij}(P))$. $P$ is a \emph{flex} at $P$ if $H_f(P) =0$.
 \\
 \\
 {\bf Theorem}  With the immediately previous definitions, we get:  If $C,D$ are curves in
-${\mathbb P}^2$ with no common component, $\exists I(P, C, D)$ such that:\\
-(i)  $I(P,C) = I(P,D,C)$,
+${\mathbb P}^2$ with no common component, $\exists I(p, P,QD)$ such that:\\
+(i)  $I(p,P,Q) = I(p,Q,P)$,
 \\
-(ii) $I(P,C,D) = \infty$ is $C$ and $D$ have a common component,
+(ii) $I(p,P,Q) = \infty$ is $P$ and $Q$ have a common component,
 \\
-(iii) $I(P, C, D) = 0$, if $P \notin C \cap D$,
+(iii) $I(p, P, Q) = 0$, if $p \notin P \cap Q$,
 \\
-(iv)  If $C$ and $D$ are lines, they intersect at a single point with multiplicity $1$,
+(iv)  If $P$ and $Q$ are lines, they intersect at a single point with multiplicity $1$,
 \\
-(v) If $C$ is defined by $F(x,y,z) = 0$,
-$C_1$ is defined by $F_1(x,y,z) = 0$,
-and $C_2$ is defined by $F_2(x,y,z) = 0$,
-$C(x,y,z) = C_1(x,y,z) C_2(x,y,z)$, $I(P, C, D)= I(C_1, C, D) + I(C_2, C, D)$,
+(v) If $P$ is defined by $P(x,y,z) = 0$,
+$P_1$ is defined by $P_1(x,y,z) = 0$,
+and $P_2$ is defined by $P_2(x,y,z) = 0$,
+$P(x,y,z) = P_1(x,y,z) P_2(x,y,z)$, $I(p, P, Q)= I(p, P_1, Q) + I(p,P_2, Q)$,
 \\
-(vi) If $C$ and $D$ are defined by $F(x,y,z) = 0$ and $G(x,y,z)=0$ of degree $m$ and
-$n$ respectively and $E=FH+G$, where $H$ is homogeneous of degree $m-n$, then $I(P, C,D)= I(P,C,E$).
+(vi) If $P$ and $Q$ are defined by $P(x,y,z) = 0$ and $Q(x,y,z)=0$ of degree $m$ and
+$n$ respectively and $E=PH+Q$, where $H$ is homogeneous of degree $m-n$, then $I(p, P,Q)= I(p,P,E$).
 \\
-Finally, if $C$ and $D$ have no common component, we can choose projective coordinates such that: (a)
-$(1,0,0) \notin C \cap C$, (b) $(1,0,0)$ does not lie on any line joining twp distinct points in $C \cap D$,
-and (c) $(1,0,0)$ does not lie on the tangent of any element of $C, D$ or any point of $C$ or $D$.
-For $P= (a,b,c) \in C \cap D$, $I(P,C,D)$ is the largest $k$, such that: $bz-cy)^k \mid R_{C,D}(Y,Z)$. \\
+Note the change in notation above.\\
+$I(p, P, Q)$ can be computed from (i)-(vi).
+\\
+Finally, if $P$ and $Q$ have no common component, we can choose projective coordinates such that: (a)
+$(1,0,0) \notin P \cap Q$, (b) $(1,0,0)$ does not lie on any line joining twp distinct points in $P \cap Q$,
+and (c) $(1,0,0)$ does not lie on the tangent of any element of any point of $P$ or $Q$.
+For $p= (a,b,c) \in P \cap Q$, $I(p,P,Q)$ is the largest $k$, such that: $bz-cy)^k \mid R_{P,Q}(Y,Z)$. \\
 There is an alternative proof below.
 \begin{quote}
+\emph{Proof:}  WLOG, $p=(0,0,1)$, $P$ and $Q$ are irreducible and $I(p,P,Q) < \infty$.  The theorem holds
+for $I(p,P,Q)=0$ and assume it holds for $I(p,P,Q)<k$, by induction. Suppose $deg(P(x,0,1)) = r$, $deg(Q(x,0,1))=s$ and
+$r \leq s$.\\
+Case 1 ($r=0$): $P(x,0,z)$ is identically $0$.  So $P(x,0,z)= y R(x,y,z)$. $Q(x,y,z)= Q(x,0,z) + y S(x,y,z)= x^q T(x,z) + yS(x,y,z)$
+with $q > 0$ and$T(0,1) \ne 0$.  So $p$ does not lie on the curve $T(x,z) = 0$.  By (iii), $I(p, y, T(x,z))= 0$ and by (iv)
+$I(p,y,x)=1$.  Thus from (v),$I(p,P,Q)= I(p, R,Q) +I(p,y,Q)$ and from (vi) $I(p,P,Q)= I(p,y,x^qT(x,z))$.
+$I(p,y,Q)=I(p,x^qT(x,z)) = qI(p,y,x)+ I(p,y,T(x,z)) = q$, and we're done by induction.\\
+Case 2 ($r > 0)$:  We can assume $P$ and $Q$ are monic in $x$.  Put $S(x,y,z)= z^{n+s-r} Q(x,y,z) -x^{s-r} z^m P(x,y,z)$.
+Note that $S(x,0,1)=Q(x,0,1)-x^{s-r}P(x,0,1)$ and $deg(S(x,0,1)) = t <s$..  $S$ is not identically $0$ by construction.
+$I(p,P,S)= I(p,P,z^{n+s-r} Q(x,y,z)) = I(p,P,Q)$.  Replace $P$ and $Q$ with $P$ and $S$.  After repeating this we're reduced
+to case 1.\\
+\\
+For i-vi:
+(i) holds by properties of determinants.  (ii) holds because $P$ and $Q$ have a common component iff $R_{P,Q}(y,z)$ is identically $0$.
+(iii):  If $p= (a,b,c) \in P \cap Q$, then $P(x,b,c)$ and $Q(x,b,c)$ have a common root so $R_{P,Q}(b,c)= 0$ and is divisible by $(bz-cy)$,
+so $I(p,P,Q)>0$.  (iv) follows from the resulting $2 \times 2$ determinant for $R$.  (v) follows from $R_x= \prod (\mu_i - \lambda_j)$.
+(vi) follows because a determinant is unchanged by adding a multiple of one row to another.
 \end{quote}
 {\bf Example:} Suppose $f(x,y)= y - x^2 + 1$ and $g(x,y)= y - x^2 -1$, so
 $F(x,y,z)= yz-x^2+z^2$ and $G(x,y,z) = xz - x^2 -z^2$.  $(0,0,1)$ is not
