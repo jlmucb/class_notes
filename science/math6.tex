@@ -375,10 +375,12 @@ There is an alternative proof below.
 \emph{Proof:}  WLOG, $p=(0,0,1)$, $P$ and $Q$ are irreducible and $I(p,P,Q) < \infty$.  The theorem holds
 for $I(p,P,Q)=0$ and assume it holds for $I(p,P,Q)<k$, by induction. Suppose $deg(P(x,0,1)) = r$, $deg(Q(x,0,1))=s$ and
 $r \leq s$.\\
+\\
 Case 1 ($r=0$): $P(x,0,z)$ is identically $0$.  So $P(x,0,z)= y R(x,y,z)$. $Q(x,y,z)= Q(x,0,z) + y S(x,y,z)= x^q T(x,z) + yS(x,y,z)$
 with $q > 0$ and$T(0,1) \ne 0$.  So $p$ does not lie on the curve $T(x,z) = 0$.  By (iii), $I(p, y, T(x,z))= 0$ and by (iv)
 $I(p,y,x)=1$.  Thus from (v),$I(p,P,Q)= I(p, R,Q) +I(p,y,Q)$ and from (vi) $I(p,P,Q)= I(p,y,x^qT(x,z))$.
 $I(p,y,Q)=I(p,x^qT(x,z)) = qI(p,y,x)+ I(p,y,T(x,z)) = q$, and we're done by induction.\\
+\\
 Case 2 ($r > 0)$:  We can assume $P$ and $Q$ are monic in $x$.  Put $S(x,y,z)= z^{n+s-r} Q(x,y,z) -x^{s-r} z^m P(x,y,z)$.
 Note that $S(x,0,1)=Q(x,0,1)-x^{s-r}P(x,0,1)$ and $deg(S(x,0,1)) = t <s$..  $S$ is not identically $0$ by construction.
 $I(p,P,S)= I(p,P,z^{n+s-r} Q(x,y,z)) = I(p,P,Q)$.  Replace $P$ and $Q$ with $P$ and $S$.  After repeating this we're reduced
@@ -1602,7 +1604,7 @@ Frey curve: $C^F_{a,b}
 y^2= x (x-a^p) (x-b^p)$.  
 If $b$ is even and $a = -1 \jmod{4}$.  Frey curve is semi-stable.
 \\
-\\ 
+\\
 {\bf Definitions:}
 Denote $E_{A,B,C,D}({\mathbb Q}) {\buildrel\rm def\over =} \; 
 y^2= Ax^3 + B x^2 + CX +D, A, B, C, D \in {\mathbb Q}$.
